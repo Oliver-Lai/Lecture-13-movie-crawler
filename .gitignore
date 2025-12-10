@@ -1,6 +1,7 @@
 # Output files
-movie.csv
+# movie.csv - Keep this file in repository
 *.csv
+!movie.csv
 
 # Python
 __pycache__/
